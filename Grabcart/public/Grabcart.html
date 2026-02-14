@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+         <meta charset="UTF-8"> 
+         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>GrabCart</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+        <link rel="stylesheet" href="general.css">
+        <link rel="stylesheet" href="checkout.css">
+        <link rel="stylesheet" href="login.css">
+        <link rel="stylesheet" href="header.css">
+        <link rel="stylesheet" href="banner.css"> 
+        <link rel="stylesheet" href="main-content.css">
+        <link rel="stylesheet" href="footer.css">
+    </head>
+   
+</head>
+<body>
+    <!--Header Section-->
+    <header class="header-body">
+        <div class="top-section">
+            <div class="left-layout-top">
+                <p id="welcome-text">Welcome to GrabCart!</p>
+            </div>
+            <div class="right-layout-top">
+                <a id="track-order-link" href="#">Track Order</a>
+            </div>
+        </div>
+
+        <div class="middle-section">   
+            <div class="left-layout">
+                <div class="logo-box"> 
+                    <h2 class="logo-name">Grab<span id="logo-name2">Cart</span></h2>
+                </div> 
+            </div>
+
+            <div class="middle-layout">
+                <input id="search-bar" type="search" placeholder="Search in GrabCart">
+                <button id="button-search" for="search-bar">
+                    <img id="search-icon" src="icon/1.png" alt="search-icon">
+                </button>
+            </div>
+
+            <div class="right-layout">
+                <button class="login-button">
+                    Sign In/ Sign up
+                </button>
+
+                <div class="login-dropdown-background">
+                    <div class="login-container">
+                        <div class="auth-title">
+                            <p>Sign in/Sign up</p>
+                        </div>    
+                        <div class="safe-text">
+                            <img src="icon/lock.jpg" alt="lock-icon">
+                            <p>Privacy and security guaranteed.</p>
+                        </div>
+                        <div class="login-logo">
+                            <h2 class="logo-name">Grab  <span id="logo-name2">Cart</span></h2>
+                        </div>    
+                        <form class="login-form">
+                            <div class="form-group">
+                                <label id="label-name" for="email">Please enter your email address</label>
+                                <input id="email" name="email" type="email">
+                                <button id="group-continue-button">Continue</button>
+                            </div>
+                            <div class="social-login-buttons">
+                                <button class="login-button-link">
+                                    <img src="icon/facebook img.avif">
+                                    <span class="btn-text">Continue With Google</span>
+                                </button>
+                                <button class="login-button-link">
+                                    <img src="icon/google.avif">
+                                    <span class="btn-text">Continue With Facebook</span> 
+                                </button>
+                                <button class="login-button-link">
+                                    <img src="icon/smartphone.jpg">
+                                    <span class="btn-text">Continue With Phone number</span>
+                                </button>
+                            </div>
+                        </form>
+
+                        <div class="forgot-password">
+                           <a href="#" >Forgot password?</a>
+                        </div>    
+
+                        <div class="terms-condition">
+                            <p>By continuing, you agree to our
+                                <a href="/terms"> Terms of Use</a>
+                                and
+                                <a href="/privacy"> Privacy Policy</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>  
+
+                <div class="cart-box">
+                    <button class="cart-button">
+                        <img id="icon-cart" src="icon/2.png" alt="cart-icon">
+                        <span id="cart-count">0</span>
+                    </button>
+
+                    <div class="cart-dropdown">
+                        <h4>Your Cart</h4>
+                        <ul id="cart-items"></ul>
+                        <p id="cart-total">Total: ₱0.00</p>
+                        <button id="checkout-button">Checkout</button>
+                    </div>
+                </div>
+            </div>
+        </div>   
+
+        <nav class="header-nav-links">
+            <ul>
+                <li><a href="#">Deals</a></li>
+                <li><a href="#">Item Protection</a></li>
+                <li><a href="#">Gifts & Extras</a></li>
+                <li><a href="#">Gift Cards</a></li>
+            </ul>
+        </nav>   
+    </header>  
+
+    <!-- Banner Section -->
+    <section class="section1-banner">
+        <div class="banner-box">
+            <a href="#" target="_blank">
+                <img id="main-banner" src="banner/banner orig.avif" alt="banner1">
+            </a>
+        </div>  
+    </section>
+
+
+        <!--Product Section-->
+        <section>  
+            <h2 class="product-title">Men's Shoes</h2>
+           <div class="product-section"> 
+                <div class="item-container">
+                    <div class="image-box">
+                        <img class="item-image" src="product/samba.webp" alt="item-picture">
+                    </div>
+
+                    <div class="item-description-box">
+                        <p class="item-description">Samba Og Men's Sneakers Shoes - Cream White</p>
+                        <div class="item-price-box">
+                            <p class="item-price">₱5,440.00</p>
+                            <button class="item-button" data-name="Samba Og Men's Sneakers Shoes" data-price="5440">
+                                <img class="icon-cart" src="icon/cart.png" alt="cart-button">
+                            </button>
+                        </div> 
+                    </div>
+                </div>
+
+                 <div class="item-container">
+                    <div class="image-box">
+                        <img class="item-image" src="product/white.avif" alt="item-picture">
+                    </div>
+
+                    <div class="item-description-box">
+                        <p class="item-description">Women'S Platform Skate Shoes, Versatile Height Increasing Lace Up Low Top Shoes,</p>
+                        <div class="item-price-box">
+                            <p class="item-price">₱3,220.00</p>
+                            <button class="item-button" data-name="Women'S Platform Skate Shoes" data-price="3220">
+                                <img class="icon-cart" src="icon/cart.png" alt="cart-button">
+                            </button>
+                        </div> 
+                    </div>
+                </div>
+
+                 <div class="item-container">
+                    <div class="image-box">
+                        <img class="item-image" src="product/white2.avif" alt="item-picture">
+                    </div>
+
+                    <div class="item-description-box">
+                        <p class="item-description">
+                            Men's White Low-Top Sneakers - Upper & PVC Sole Skate Shoes, Round Toe Casual Streetwear with Vertical/Horizontal Stripes - All-Season Durable Skateboarding Footwear
+                        </p>
+                        <div class="item-price-box">
+                            <p class="item-price">₱2,440.00</p>
+                            <button class="item-button" data-name="Men's White Low-Top Sneakers" data-price="2440">
+                                <img class="icon-cart" src="icon/cart.png" alt="cart-button">
+                            </button>
+                        </div> 
+                    </div>
+                </div>
+
+                 <div class="item-container">
+                    <div class="image-box">
+                        <img class="item-image" src="product/black.avif" alt="item-picture">
+                    </div>
+
+                    <div class="item-description-box">
+                        <p class="item-description">Men's Breathable Mesh Sneakers - Non-Slip, Durable Black Casual Shoes for Hiking, Running, and Casual Attire, Lightweight and Comfortable with EVA Sole, Running Footwear </p>
+                        <div class="item-price-box">
+                            <p class="item-price">₱1,240.00</p>
+                            <button class="item-button" data-name="Men's Breathable Mesh Sneakers" data-price="1240">
+                                <img class="icon-cart" src="icon/cart.png" alt="cart-button">
+                            </button>
+                        </div> 
+                    </div>
+                </div>
+
+                 <div class="item-container">
+                    <div class="image-box">
+                        <img class="item-image" src="product/orange.avif" alt="item-picture">
+                    </div>
+
+                    <div class="item-description-box">
+                        <p class="item-description">Couple's Matching Slippers - Unisex Clogs with Slip-On Design, Cushioned & Arch - /Outdoor House for Men & Women, Durable Sole for Home,, Beach, Walking</p>
+                        <div class="item-price-box">
+                            <p class="item-price">₱1,340.00</p>
+                            <button class="item-button" data-name="Couple's Matching Slippers" data-price="1340">
+                                <img class="icon-cart" src="icon/cart.png" alt="cart-button">
+                            </button>
+                        </div> 
+                    </div>
+                </div>
+
+                <!---------PRODUCT-ROW-2---------->
+                 <div class="item-container">
+                    <div class="image-box">
+                        <img class="item-image" src="product/6.avif" alt="item-picture">
+                    </div>
+
+                    <div class="item-description-box">
+                        <p class="item-description">Men's Bright Color Business Casual Shoes for Weddings and Office Wear</p>
+                        <div class="item-price-box">
+                            <p class="item-price">₱2,361.00</p>
+                            <button class="item-button" data-name="Men's Bright Color Business Casual Shoes" data-price="2361">
+                                <img class="icon-cart" src="icon/cart.png" alt="cart-button">
+                            </button>
+                        </div> 
+                    </div>
+                </div>
+
+                 <div class="item-container">
+                    <div class="image-box">
+                        <img class="item-image" src="product/7.avif" alt="item-picture">
+                    </div>
+
+                    <div class="item-description-box">
+                        <p class="item-description">Men's Comfortable Loafers, Breathable Canvas Shoes, Slip-Resistant Casual Slip-Ons for Indoor and Outdoor Daily Wear</p>
+                        <div class="item-price-box">
+                            <p class="item-price">₱1,100.00</p>
+                            <button class="item-button" data-name=">Men's Comfortable Loafers" data-price="1100">
+                                <img class="icon-cart" src="icon/cart.png" alt="cart-button">
+                            </button>
+                        </div> 
+                    </div>
+                </div>
+
+                 <div class="item-container">
+                    <div class="image-box">
+                        <img class="item-image" src="product/8.avif" alt="item-picture">
+                    </div>
+
+                    <div class="item-description-box">
+                        <p class="item-description">Men's Classic Business Shoes - Low-top Slip-on Design, Versatile Casual Style, Suitable for Daily Wear - Essential Formal Business Casual Shoes for the Workplace</p>
+                        <div class="item-price-box">
+                            <p class="item-price">₱2,500.00</p>
+                            <button class="item-button" data-name="Men's Classic Business Shoes" data-price="2500">
+                                <img class="icon-cart" src="icon/cart.png" alt="cart-button">
+                            </button>
+                        </div> 
+                    </div>
+                </div>
+
+                 <div class="item-container">
+                    <div class="image-box">
+                        <img class="item-image" src="product/9.avif" alt="item-picture">
+                    </div>
+
+                    <div class="item-description-box">
+                        <p class="item-description">Men's Snow Sports Shoes, Outdoor Soft-Sole Wear-Resistant Running Shoes, Fashionable Versatile -Lined Warm Snow Boots</p>
+                        <div class="item-price-box">
+                            <p class="item-price">₱1,148.00</p>
+                            <button class="item-button" data-name="Men's Snow Sports Shoes" data-price="1148">
+                                <img class="icon-cart" src="icon/cart.png" alt="cart-button">
+                            </button>
+                        </div> 
+                    </div>
+                </div>
+
+                 <div class="item-container">
+                    <div class="image-box">
+                        <img class="item-image" src="product/10.avif" alt="item-picture">
+                    </div>
+
+                    <div class="item-description-box">
+                        <p class="item-description">Summer soft sole comfortable cloth shoes lightweight Men's casual shoes</p>
+                        <div class="item-price-box">
+                            <p class="item-price">₱2,240.00</p>
+                            <button class="item-button" data-name="Summer soft sole comfortable cloth shoes" data-price="2240">
+                                <img class="icon-cart" src="icon/cart.png" alt="cart-button">
+                            </button>
+                        </div> 
+                    </div>
+                </div>
+           </div>       
+        </section>
+
+        <!----------PRODUCT-SECTION 2---------------->
+        <section> 
+
+           <h2 class="product-title">Women's Clothing</h2>
+
+           <div class="product-section"> 
+                <div class="item-container">
+                    <div class="image-box">
+                        <img class="item-image" src="product/w1.avif" alt="item-picture">
+                    </div>
+
+                    <div class="item-description-box">
+                        <p class="item-description">Korean-style Women's V-neck Long-sleeved Shirt with Front Lace-up and Pure Color</p>
+                        <div class="item-price-box">
+                            <p class="item-price">₱440.00</p>
+                            <button class="item-button" data-name="Korean-style Women's V-neck Long-sleeved" data-price="440">
+                                <img class="icon-cart" src="icon/cart.png" alt="cart-button">
+                            </button>
+                        </div> 
+                    </div>
+                </div>
+
+                 <div class="item-container">
+                    <div class="image-box">
+                        <img class="item-image" src="product/w2.avif" alt="item-picture">
+                    </div>
+
+                    <div class="item-description-box">
+                        <p class="item-description">Fashionable Versatile Casual Loose Round Neck Short Sleeve Dress</p>
+                        <div class="item-price-box">
+                            <p class="item-price">₱230.00</p>
+                            <button class="item-button" data-name="Fashionable Versatile Casual Loose Round Neck" data-price="230">
+                                <img class="icon-cart" src="icon/cart.png" alt="cart-button">
+                            </button>
+                        </div> 
+                    </div>
+                </div>
+
+                 <div class="item-container">
+                    <div class="image-box">
+                        <img class="item-image" src="product/w3.avif" alt="item-picture">
+                    </div>
+
+                    <div class="item-description-box">
+                        <p class="item-description">
+                            Zd092207 Directional Funds Women'S Stylish Dress
+                        </p>
+                        <div class="item-price-box">
+                            <p class="item-price">₱365.00</p>
+                            <button class="item-button" data-name=" Directional Funds Women'S Stylish Dress" data-price="365">
+                                <img class="icon-cart" src="icon/cart.png" alt="cart-button">
+                            </button>
+                        </div> 
+                    </div>
+                </div>
+
+                 <div class="item-container">
+                    <div class="image-box">
+                        <img class="item-image" src="product/w4.avif" alt="item-picture">
+                    </div>
+
+                    <div class="item-description-box">
+                        <p class="item-description">Summer Stylish Short Tank Dress</p>
+                        <div class="item-price-box">
+                            <p class="item-price">₱1,000.00</p>
+                            <button class="item-button" data-name="Summer Stylish Short Tank Dress" data-price="1000">
+                                <img class="icon-cart" src="icon/cart.png" alt="cart-button">
+                            </button>
+                        </div> 
+                    </div>
+                </div>
+
+                 <div class="item-container">
+                    <div class="image-box">
+                        <img class="item-image" src="product/w5.avif" alt="item-picture">
+                    </div>
+
+                    <div class="item-description-box">
+                        <p class="item-description">New Women'S Stylish Vacation Elegant Embroidered Patchwork Lantern Sleeve Short-Sleeve Dress</p>
+                        <div class="item-price-box">
+                            <p class="item-price">₱440.00</p>
+                            <button class="item-button" data-name="New Women'S Stylish Vacation Elegant Embroidered Patchwork Lantern Sleeve" data-price="440">
+                                <img class="icon-cart" src="icon/cart.png" alt="cart-button">
+                            </button>
+                        </div> 
+                    </div>
+                </div>
+
+                <!--------PRODUCT-ROW-2---------->
+                 <div class="item-container">
+                    <div class="image-box">
+                        <img class="item-image" src="product/w6.avif" alt="item-picture">
+                    </div>
+
+                    <div class="item-description-box">
+                        <p class="item-description">Double Layer Mini Pleated Skirt High Waist Cake Skirt Elastic Waist</p>
+                        <div class="item-price-box">
+                            <p class="item-price">₱940.00</p>
+                            <button class="item-button" data-name="Double Layer Mini Pleated Skirt High Waist Cake Skirt Elastic Waist" data-price="940">
+                                <img class="icon-cart" src="icon/cart.png" alt="cart-button">
+                            </button>
+                        </div> 
+                    </div>
+                </div>
+
+                 <div class="item-container">
+                    <div class="image-box">
+                        <img class="item-image" src="product/w7.avif" alt="item-picture">
+                    </div>
+
+                    <div class="item-description-box">
+                        <p class="item-description">Korean Style Women'S Sweater with V-Neck And Long Sleeves, Featuring a Hollow Design</p>
+                        <div class="item-price-box">
+                            <p class="item-price">₱740.00</p>
+                            <button class="item-button" data-name="Korean Style Women'S Sweater with V-Neck And Long Sleeves," data-price="740">
+                                <img class="icon-cart" src="icon/cart.png" alt="cart-button">
+                            </button>
+                        </div> 
+                    </div>
+                </div>
+
+                 <div class="item-container">
+                    <div class="image-box">
+                        <img class="item-image" src="product/w8.avif" alt="item-picture">
+                    </div>
+
+                    <div class="item-description-box">
+                        <p class="item-description">Women'S Satin Shirt Long Sleeve Blouse | Elegant V-Neck Button Top for Work Office Casual, Fashionable Slim Fit, Solid Color</p>
+                        <div class="item-price-box">
+                            <p class="item-price">₱542.00</p>
+                            <button class="item-button" data-name="Women'S Satin Shirt Long Sleeve Blouse " data-price="542">
+                                <img class="icon-cart" src="icon/cart.png" alt="cart-button">
+                            </button>
+                        </div> 
+                    </div>
+                </div>
+
+                 <div class="item-container">
+                    <div class="image-box">
+                        <img class="item-image" src="product/w9.avif" alt="item-picture">
+                    </div>
+
+                    <div class="item-description-box">
+                        <p class="item-description">Y2K Style Cartoon Cat Patch Print T-Shirt | Women'S Casual Loose Fit Short Sleeve Tee, Spring/Summer/Fall Fashion, Animal Pattern, Black with Colorful Cat Design</p>
+                        <div class="item-price-box">
+                            <p class="item-price">₱250.00</p>
+                            <button class="item-button" data-name="Y2K Style Cartoon Cat Patch Print T-Shirt" data-price="250">
+                                <img class="icon-cart" src="icon/cart.png" alt="cart-button">
+                            </button>
+                        </div> 
+                    </div>
+                </div>
+
+                 <div class="item-container">
+                    <div class="image-box">
+                        <img class="item-image" src="product/w10.avif" alt="item-picture">
+                    </div>
+
+                    <div class="item-description-box">
+                        <p class="item-description">Fashionable Women'S Letter Print Button-Up Shirt - Casual Long-Sleeve Collared Shirt, Made of a And Blend, Machine Washable, Perfect for Spring And Autumn</p>
+                        <div class="item-price-box">
+                            <p class="item-price">₱880.00</p>
+                            <button class="item-button" data-name="Fashionable Women'S Letter Print Button-Up Shirt" data-price="880">
+                                <img class="icon-cart" src="icon/cart.png" alt="cart-button">
+                            </button>
+                        </div> 
+                    </div>
+                </div>
+           </div> 
+        </section>
+
+        <!-----------------PRODUCT-SECTION-3---------------------->
+
+        <section>
+ 
+            <h2 class="product-title">Men's Clothing</h2>
+            
+           <div class="product-section"> 
+                <div class="item-container">
+                    <div class="image-box">
+                        <img class="item-image" src="product/m1.avif" alt="item-picture">
+                    </div>
+
+                    <div class="item-description-box">
+                        <p class="item-description">Striped Color-blocked Round-neck Long-sleeve Ribbed Pullover Knit Sweater</p>
+                        <div class="item-price-box">
+                            <p class="item-price">₱744.00</p>
+                            <button class="item-button" data-name="Striped Color-blocked Round-neck" data-price="744">
+                                <img class="icon-cart" src="icon/cart.png" alt="cart-button">
+                            </button>
+                        </div> 
+                    </div>
+                </div>
+
+                 <div class="item-container">
+                    <div class="image-box">
+                        <img class="item-image" src="product/m2.avif" alt="item-picture">
+                    </div>
+
+                    <div class="item-description-box">
+                        <p class="item-description">Mens Korean Style Character Print Oversized Long Sleeve Sweatshirt Red Black Multi Color M-2XL Daily Casual Wear 48H Shipping Trendy Low Price</p>
+                        <div class="item-price-box">
+                            <p class="item-price">₱540.00</p>
+                            <button class="item-button" data-name="Mens Korean Style Character Print Oversized Long Sleeve Sweatshirt" data-price="540">
+                                <img class="icon-cart" src="icon/cart.png" alt="cart-button">
+                            </button>
+                        </div> 
+                    </div>
+                </div>
+
+                 <div class="item-container">
+                    <div class="image-box">
+                        <img class="item-image" src="product/m3.avif" alt="item-picture">
+                    </div>
+
+                    <div class="item-description-box">
+                        <p class="item-description">
+                           Men'S Spring And Autumn Thin Fake Two-Piece Lapel Button Long-Sleeved Knitted Pullover Shirt with Chest Embroidery And Button Placket, Suitable for Daily Commuting, Travel, Office And Other Various Scenes, And Is Also The First Choice for Gifts
+                        </p>
+                        <div class="item-price-box">
+                            <p class="item-price">₱771.00</p>
+                            <button class="item-button" data-name="Men'S Spring And Autumn Thin Fake Two-Piece Lapel Button Long-Sleeved Knitted Pullover Shirt" data-price="771">
+                                <img class="icon-cart" src="icon/cart.png" alt="cart-button">
+                            </button>
+                        </div> 
+                    </div>
+                </div>
+
+                 <div class="item-container">
+                    <div class="image-box">
+                        <img class="item-image" src="product/m4.avif" alt="item-picture">
+                    </div>
+
+                    <div class="item-description-box">
+                        <p class="item-description">Men's Autumn/Winter Long-Sleeve Knit Sweater with Lapel, Warm and Fashionable Casual Top for Daily Wear</p>
+                        <div class="item-price-box">
+                            <p class="item-price">₱455.00</p>
+                            <button class="item-button" data-name="Men's Autumn/Winter Long-Sleeve Knit Sweater with Lapel" data-price="455">
+                                <img class="icon-cart" src="icon/cart.png" alt="cart-button">
+                            </button>
+                        </div> 
+                    </div>
+                </div>
+
+                 <div class="item-container">
+                    <div class="image-box">
+                        <img class="item-image" src="product/m5.avif" alt="item-picture">
+                    </div>
+
+                    <div class="item-description-box">
+                        <p class="item-description">Spring/Autumn/Winter New Japanese Korean Loose Casual Pearl Texture College Unisex Knit Niche Design Long Sleeve Drop Shoulder Simple Round Neck Sweater</p>
+                        <div class="item-price-box">
+                            <p class="item-price">₱492.00</p>
+                            <button class="item-button" data-name="Spring/Autumn/Winter New Japanese Korean Loose Casual Pearl Texture College" data-price="492">
+                                <img class="icon-cart" src="icon/cart.png" alt="cart-button">
+                            </button>
+                        </div> 
+                    </div>
+                </div>
+
+                <!--------PRODUCT-ROW-2---------->
+                 <div class="item-container">
+                    <div class="image-box">
+                        <img class="item-image" src="product/m6.avif" alt="item-picture">
+                    </div>
+
+                    <div class="item-description-box">
+                        <p class="item-description">Summer Men's Round Neck Short Sleeved T-shirt with Bicycle Letter Pattern Print, Versatile Daily Loose Base Shirt, Versatile Sports Outerwear, Men's Clothing</p>
+                        <div class="item-price-box">
+                            <p class="item-price">₱197.00</p>
+                            <button class="item-button" data-name="Summer Men's Round Neck Short Sleeved T-shirt" data-price="197">
+                                <img class="icon-cart" src="icon/cart.png" alt="cart-button">
+                            </button>
+                        </div> 
+                    </div>
+                </div>
+
+                 <div class="item-container">
+                    <div class="image-box">
+                        <img class="item-image" src="product/m7.avif" alt="item-picture">
+                    </div>
+
+                    <div class="item-description-box">
+                        <p class="item-description">Men's Summer Casual Short-Sleeve T-Shirt with a Coffee Graphic.</p>
+                        <div class="item-price-box">
+                            <p class="item-price">₱391.00</p>
+                            <button class="item-button" data-name="Men's Summer Casual Short-Sleeve T-Shirt with a Coffee Graphic" data-price="391">
+                                <img class="icon-cart" src="icon/cart.png" alt="cart-button">
+                            </button>
+                        </div> 
+                    </div>
+                </div>
+
+                 <div class="item-container">
+                    <div class="image-box">
+                        <img class="item-image" src="product/m8.avif" alt="item-picture">
+                    </div>
+
+                    <div class="item-description-box">
+                        <p class="item-description">Comfortable Fit Summer Short Sleeve T-Shirt | Crew Neck, Slight Stretch Fabric, Geometric Pattern, Regular Fit, for Adults</p>
+                        <div class="item-price-box">
+                            <p class="item-price">₱610.00</p>
+                            <button class="item-button" data-name="Comfortable Fit Summer Short Sleeve T-Shirt | Crew Neck, Slight Stretch Fabric" data-price="610">
+                                <img class="icon-cart" src="icon/cart.png" alt="cart-button">
+                            </button>
+                        </div> 
+                    </div>
+                </div>
+
+                 <div class="item-container">
+                    <div class="image-box">
+                        <img class="item-image" src="product/m9.avif" alt="item-picture">
+                    </div>
+
+                    <div class="item-description-box">
+                        <p class="item-description">Fashionable Graphic Print Casual Summer Short Sleeve T-Shirt</p>
+                        <div class="item-price-box">
+                            <p class="item-price">₱220.00</p>
+                            <button class="item-button" data-name="Fashionable Graphic Print Casual Summer Short Sleeve T-Shirt" data-price="220">
+                                <img class="icon-cart" src="icon/cart.png" alt="cart-button">
+                            </button>
+                        </div> 
+                    </div>
+                </div>
+
+                 <div class="item-container">
+                    <div class="image-box">
+                        <img class="item-image" src="product/m10.avif" alt="item-picture">
+                    </div>
+
+                    <div class="item-description-box">
+                        <p class="item-description">Motorcycle Rider T-Shirt - Adventure Short Sleeve Shirt with Motorcycle & Rider, Machine Washable Summer Riding Apparel for Motorcycle Enthusiasts, Casual Gear (Stock Available) - Male Casual Wear</p>
+                        <div class="item-price-box">
+                            <p class="item-price">₱991.00</p>
+                            <button class="item-button" data-name="Motorcycle Rider T-Shirt - Adventure Short Sleeve Shirt" data-price="991">
+                                <img class="icon-cart" src="icon/cart.png" alt="cart-button">
+                            </button>
+                        </div> 
+                    </div>
+                </div>
+           </div> 
+
+
+        </section>
+
+
+
+
+    <footer>
+        <div class="footer-section">
+            <div class="footer-left-layout">
+                <div class="contact-box">
+                    <h4 class="title-info">Contact us</h4>
+                    <p class="footer-text">Email:support@grabcart.com</p>
+                    <p class="footer-text">+63 912 123 456</p>
+                </div>
+
+                <div class="social-box">
+                    <h4 class="title-info">Follow us</h4>
+                    <p class="footer-text">Stay connected for updates & promos:</p>
+
+                    <div class="social-img-box">
+                        <a href="#" target="_blank">
+                            <img class="social-icon" src="icon/facebook.png" alt="facebook-icon">
+                        </a>
+
+                        <a href="#" target="_blank">
+                            <img class="social-icon" src="icon/instagram.png" alt="instagram-icon">
+                        </a>
+
+                        <a href="#" target="_blank">
+                            <img class="social-icon" src="icon/twitter.png" alt="twitter-icon">
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+                    <!------------------RIGHT-LAYOUT------------------------->
+            <div class="footer-right-layout">
+                <div class="nav-link">
+                    <nav class="footer-navbar">
+                        <h4 class="title-info">Customer Service</h4>
+                        <ul>
+                            <li><a href="#">Help Center</a></li>
+                            <li><a href="#">FAQs</a></li>
+                            <li><a href="#">Shipping & Delivery</a></li>
+                            <li><a href="#">Return & Refunds</a></li>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms & Conditions</a></li>
+                        </ul>
+                    </nav>	
+                </div>
+
+                    <div class="payment-container">
+
+                        <h4 class="title-info">Payment Methods</h4>
+
+                        <div class="payment-img-box">
+
+                            <div class="payment-icon">
+                                <img src="icon/Gcash.webp" alt="gcash-logo">
+                            </div>
+
+                            <div class="payment-icon">
+                                <img src="icon/maya.webp" alt="paymaya-logo">
+                            </div>
+
+                            <div class="payment-icon">
+                                <img src="icon/Visa.png" alt="Vissa-logo">
+                            </div>
+                            
+                        </div>
+                    </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 GrabCart. All rights reserved.</p>
+        </div>
+
+    </footer>
+
+    
+     <!-- CHECKOUT MODAL -->
+    <div id="checkout-modal" class="checkout-modal">
+        <div class="checkout-content">
+            <span class="close-button">&times;</span>
+            <h2>Checkout</h2>
+            <ul id="checkout-items"></ul>
+            <p id="checkout-total"></p>
+            <button id="confirm-checkout">Confirm Purchase</button>
+            <p id="confirmation-message" style="color:green; margin-top:10px; display:none;"></p>
+        </div>
+    </div>
+
+    <!-- TRACK ORDER MODAL -->
+    <div id="track-modal" class="checkout-modal">
+        <div class="checkout-content">
+            <span class="close-track">&times;</span>
+            <h2>Track Your Order</h2>
+            <input type="text" id="order-id-input" placeholder="Enter Order ID (e.g. GC12345)" style="width:100%; padding:10px; margin:10px 0;">
+            <button id="track-order-btn">Track Order</button>
+            <p id="order-status" style="margin-top:15px; font-weight:bold;"></p>
+        </div>
+    </div>
+
+    <script src="function js/scroll function.js"></script>
+    <script src="function js/main.js"></script>
+
+    </body>
+</html>

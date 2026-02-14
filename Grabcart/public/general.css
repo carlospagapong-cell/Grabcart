@@ -1,0 +1,22 @@
+*{
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    height: 100%;
+    margin: 0;
+    padding-top: 8rem;
+    background-color:linear-gradient(180deg, #ffffff 0%, #f6f7f9 100%);
+}
+
+section{
+    padding: 0 18rem;
+}
+
+
+
+

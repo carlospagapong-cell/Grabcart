@@ -1,0 +1,16 @@
+.section1-banner{
+    display: flex;
+    background-color: rgb(165, 7, 7);
+}
+
+.banner-box{
+    width: 100%;
+    height: 260px;
+}
+#main-banner{
+    object-fit: contain;
+    width: 100%;
+    height: 100%;
+  
+}
+
